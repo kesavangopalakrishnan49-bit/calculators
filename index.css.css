@@ -1,0 +1,12 @@
+.container{
+	
+	 margin:50px
+	 background-repeat:no-repeat;
+	 background-size:cover;
+}
+body{
+	
+	 background-image:url("images.c/download.jpeg");
+	 background-repeat:no-repeat;
+	 background-size:cover;
+}

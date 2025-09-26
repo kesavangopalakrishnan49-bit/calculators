@@ -1,0 +1,54 @@
+<html>
+ <head>
+ <title>java script</title>
+ <link rel="stylesheet" href="jw.css">
+  <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+		  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+		  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+		  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+ 
+ </head>
+<body>
+ <marquee CLASS="text-danger"><h1>PLEASE ENTER A VALUE FOR CALCULATION</h1></marquee>
+      <center>
+	  <div class="container">
+	  <h1 class="text-danger">CALCULATOR<h1>
+      <form>
+	  <input type="text" id="value" name="1"><br><br>
+	  <input type="text" id="value2" name="2"><br><br>
+	  <button type="button"  onclick="add()" class="btn btn-danger">Add </button>
+	  <button type="button"  onclick="sub()"class="btn btn-danger">sub </button>
+	  <button type="button"  onclick="multi()"class="btn btn-danger">multi </button>
+	  <p id="demo"> </p>
+	 </form>
+	  <center>
+	
+	<script>
+	function add()
+	{
+	  var a=Number(document.getElementById("value").value);
+	  var b=Number(document.getElementById("value2").value);
+	  var c= a + b;
+	   document.getElementById("demo").innerHTML="result:"+c;
+	
+	}
+	function sub(){
+		var a= Number(document.getElementById("value").value);
+		var b= Number(document.getElementById("value2").value);
+		var c=a-b;
+		document.getElementById("demo").innerHTML="result:"+c;
+	}
+	   function multi(){
+	     var a=Number(document.getElementById("value").value);
+	      var b=Number(document.getElementById("value2").value);
+	       var c=a*b;
+		     document.getElementById("demo").innerHTML="result:"+c;
+	   }
+	
+ </script>
+
+</body>
+
+</head>
+</html>
